@@ -1,0 +1,32 @@
+22:58:21 başlangıç fan=%25/%25 cpu=42C güç=performance sınır=%100
+22:58:21 BÖLÜM 1: sürücü kapalı
+22:58:37   sürücüsüz cpu=41C
+22:58:52   sürücüsüz cpu=42C
+22:59:07   sürücüsüz cpu=40C
+22:59:22   sürücüsüz cpu=69C
+22:59:37   sürücüsüz cpu=40C
+22:59:52   sürücüsüz cpu=41C
+23:00:07   sürücüsüz cpu=52C
+23:00:22   sürücüsüz cpu=44C
+23:00:37   sürücüsüz cpu=44C
+23:00:52   sürücüsüz cpu=45C
+23:01:07   sürücüsüz cpu=49C
+23:01:22   sürücüsüz cpu=46C
+23:01:23   yüklendi+0sn fan=%0/%0 cpu=47C mod=0xa0
+23:01:24   yüklendi+1sn fan=%0/%0 cpu=46C mod=0xa0
+23:01:25   yüklendi+2sn fan=%0/%0 cpu=46C mod=0xa0
+23:01:26   yüklendi+3sn fan=%0/%0 cpu=47C mod=0xa0
+23:01:27   yüklendi+4sn fan=%0/%0 cpu=47C mod=0xa0
+23:01:28   yüklendi+5sn fan=%0/%0 cpu=47C mod=0xa0
+23:01:30   yüklendi+6sn fan=%0/%0 cpu=46C mod=0xa0
+23:01:31   yüklendi+7sn fan=%0/%0 cpu=47C mod=0xa0
+23:01:32   yüklendi+8sn fan=%0/%0 cpu=47C mod=0xa0
+23:01:33   yüklendi+9sn fan=%0/%0 cpu=48C mod=0xa0
+23:01:34   yüklendi+10sn fan=%0/%0 cpu=46C mod=0xa0
+23:01:35   yüklendi+11sn fan=%0/%0 cpu=47C mod=0xa0
+23:01:38 BÖLÜM 2: hız sınırı
+23:02:07   sınır=% 40 (power-saver) son8sn: cpu=48C fan=%0 MHz=1799 | tepe cpu=49C fan=%0
+23:02:36   sınır=% 50 (power-saver) son8sn: cpu=50C fan=%0 MHz=2300 | tepe cpu=51C fan=%0
+23:03:05   sınır=% 60 (power-saver) son8sn: cpu=53C fan=%0 MHz=2800 | tepe cpu=55C fan=%0
+23:03:34   sınır=%100 (performance) son8sn: cpu=78C fan=%45 MHz=4503 | tepe cpu=85C fan=%50
+23:03:35 GERİ DÖNÜŞ servis=active mod=ofis güç=performance sınır=%100

@@ -1,0 +1,66 @@
+--- a/src/uniwill_keyboard.h
++++ b/src/uniwill_keyboard.h
+@@ -1407,8 +1407,9 @@
+ 	if (uw_feats->uniwill_has_mini_led_local_dimming)
+ 		uw_mini_led_local_dimming_loaded = sysfs_create_group(&dev->dev.kobj, &uw_mini_led_local_dimming_attr_group) == 0;
+ 
+-	// Set default to off
+-	uw_set_mini_led_local_dimming(false);
++	// fanModu: desteklenmeyen cihazda WMI ozellik komutu gonderme
++	if (uw_feats->uniwill_has_mini_led_local_dimming)
++		uw_set_mini_led_local_dimming(false);
+ }
+ 
+ static ssize_t uw_mini_led_local_dimming_show(struct device *child,
+@@ -2179,7 +2180,9 @@
+ 	// FIXME Hard set balanced profile until we have implemented a way to
+ 	// switch it while tuxedo_io is loaded
+ 	// uw_ec_write_addr(0x51, 0x07, 0x00, 0x00, &reg_write_return);
+-	uniwill_write_ec_ram(0x0751, 0x00);
++	// fanModu: modu sifirlama, yalnizca oku ve gunluge yaz
++	if (uniwill_read_ec_ram(0x0751, &data) == 0)
++		pr_info("fanModu: baslangic 0x0751 = 0x%02x\n", data);
+ 
+ 	if (uw_feats->uniwill_profile_v1) {
+ 		// Set manual-mode fan-curve in 0x0743 - 0x0747
+--- a/src/uniwill_leds.h
++++ b/src/uniwill_leds.h
+@@ -37,7 +37,7 @@
+ 
+ uniwill_kb_backlight_type_t uniwill_leds_get_backlight_type_extern(void);
+ void uniwill_leds_restore_state_extern(void);
+-bool uniwill_leds_notify_brightness_change_extern(void);
++bool uniwill_leds_notify_brightness_change_extern(bool toggle_key);
+ 
+ // TODO The following should go into a seperate .c file, but for this to work more reworking is required in the tuxedo_keyboard structure.
+ 
+@@ -432,7 +432,7 @@
+ }
+ EXPORT_SYMBOL(uniwill_leds_restore_state_extern);
+ 
+-bool uniwill_leds_notify_brightness_change_extern(void) {
++bool uniwill_leds_notify_brightness_change_extern(bool toggle_key) {
+ 	int result = 0;
+ 	u8 data = 0, brightness = 0;
+ 
+@@ -448,7 +448,8 @@
+ 			}
+ 			else if (uniwill_kb_backlight_type == UNIWILL_KB_BACKLIGHT_TYPE_1_ZONE_RGB) {
+ 				result = 0;
+-				if (uniwill_mcled_cdev.led_cdev.brightness == brightness) {
++				// fanModu: yalnizca ac/kapat tusunda; yoksa Fn+F6/F7 sinirlarda basa sariyor
++				if (toggle_key && uniwill_mcled_cdev.led_cdev.brightness == brightness) {
+ 					// Workaround for devices where EC does not react to FN+space in manual mode (know device: Polaris Gen2)
+ 					result = uniwill_write_kbd_bl_brightness((brightness + 1) % 5);
+ 					if (result) {
+--- a/src/uniwill_keyboard.h
++++ b/src/uniwill_keyboard.h
+@@ -326,7 +326,7 @@
+ 			// Notify userspace/UPower that the firmware changed the keyboard backlight
+ 			// brightness on white only keyboards. Fallthrough on other keyboards to
+ 			// emit KEY_KBDILLUMTOGGLE.
+-			if (uniwill_leds_notify_brightness_change_extern())
++			if (uniwill_leds_notify_brightness_change_extern(code == UNIWILL_KEY_KBDILLUMTOGGLE))
+ 				return;
+ 			fallthrough;
+ 		default:

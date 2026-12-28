@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.fan-modu" path="/org/gnome/shell/extensions/fan-modu/">
+    <key name="mod-tusu" type="as">
+      <default>['&lt;Super&gt;&lt;Alt&gt;F6']</default>
+      <summary>Sıradaki moda geçiren kısayol (laptopun mod tuşu bu kombinasyonu gönderir)</summary>
+    </key>
+  </schema>
+</schemalist>

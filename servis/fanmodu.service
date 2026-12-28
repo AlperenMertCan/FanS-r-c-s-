@@ -1,0 +1,41 @@
+[Unit]
+Description=Fan Modu (Ofis/Oyun/Turbo/Maks Fan) servisi
+After=systemd-modules-load.service dbus.socket
+
+[Service]
+Type=dbus
+BusName=org.fanmodu.FanModu1
+ExecStart=/usr/bin/python3 -I /usr/local/lib/fanmodu/fanmodu-servis.py
+# Servis hangi nedenle durursa dursun işlemci hız sınırı kalkar
+ExecStopPost=-/bin/sh -c 'echo 100 > /sys/devices/system/cpu/intel_pstate/max_perf_pct'
+Restart=on-failure
+RestartSec=5
+StateDirectory=fanmodu
+StateDirectoryMode=0755
+UMask=0022
+DevicePolicy=closed
+DeviceAllow=char-tuxedo_io_cdev rw
+CapabilityBoundingSet=
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateNetwork=yes
+RestrictAddressFamilies=AF_UNIX
+ProtectKernelTunables=yes
+# Tek istisna: işlemci hız sınırı
+ReadWritePaths=-/sys/devices/system/cpu/intel_pstate/max_perf_pct
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+
+[Install]
+WantedBy=multi-user.target

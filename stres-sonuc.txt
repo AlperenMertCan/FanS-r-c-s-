@@ -1,0 +1,18 @@
+başlangıç: mod=turbo güç=performance kısma_sayacı=20691
+  ofis     5sn cpu=65C fan=%25 yük=5 MHz=3900
+  ofis     9sn cpu=61C fan=%25 yük=6 MHz=3412
+  ofis    14sn cpu=60C fan=%30 yük=8 MHz=3300
+  ofis    18sn cpu=56C fan=%32 yük=10 MHz=3200
+  ofis    23sn cpu=59C fan=%32 yük=12 MHz=3102
+  ofis    28sn cpu=57C fan=%31 yük=13 MHz=2904
+  ofis    32sn cpu=62C fan=%30 yük=15 MHz=2814
+  ofis    37sn cpu=62C fan=%30 yük=16 MHz=2803
+  oyun     5sn cpu=85C fan=%25 yük=4 MHz=4400
+  oyun     9sn cpu=86C fan=%32 yük=2 MHz=4345
+  oyun    14sn cpu=79C fan=%40 yük=4 MHz=4143
+  oyun    18sn cpu=79C fan=%46 yük=5 MHz=4400
+  oyun    23sn cpu=81C fan=%54 yük=3 MHz=3931
+geri dönüldü: turbo
+ÖZET
+ofis  fan_tepe=%32 son12sn: fan=%30 cpu=60C yük=15.3 MHz=2865 | cpu_tepe=68C kısma=+0
+oyun: 90C, 90C sınırı. Test bitirildi.

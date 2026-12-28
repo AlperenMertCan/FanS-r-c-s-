@@ -1,0 +1,37 @@
+=== 2026-12-25 14:36:07 mod=ofis güç=power-saver (önce: turbo/performance)
+14:36:07 a{sv} 5 "driver" b true "mode" s "ofis" "cpu_temp" d 47 "fan1" i 25 "fan2" i 25 yük=0.46 gpu=active
+14:36:13 a{sv} 5 "driver" b true "mode" s "ofis" "cpu_temp" d 47 "fan1" i 25 "fan2" i 25 yük=0.42 gpu=active
+14:36:19 a{sv} 5 "driver" b true "mode" s "ofis" "cpu_temp" d 45 "fan1" i 25 "fan2" i 25 yük=0.39 gpu=suspended
+14:36:25 a{sv} 5 "driver" b true "mode" s "ofis" "cpu_temp" d 46 "fan1" i 25 "fan2" i 25 yük=0.36 gpu=suspended
+14:36:31 a{sv} 5 "driver" b true "mode" s "ofis" "cpu_temp" d 45 "fan1" i 25 "fan2" i 25 yük=0.38 gpu=suspended
+14:36:38 a{sv} 5 "driver" b true "mode" s "ofis" "cpu_temp" d 45 "fan1" i 25 "fan2" i 25 yük=0.35 gpu=suspended
+14:36:44 a{sv} 5 "driver" b true "mode" s "ofis" "cpu_temp" d 45 "fan1" i 25 "fan2" i 25 yük=0.32 gpu=suspended
+14:36:50 maks cpu=45C fan1=%100 fan2=%100 yük=0.29 gpu=active
+14:36:56 turbo cpu=45C fan1=%25 fan2=%25 yük=0.25 gpu=active
+14:37:02 maks cpu=44C fan1=%100 fan2=%100 yük=0.31 gpu=active
+14:37:08 maks cpu=42C fan1=%100 fan2=%100 yük=0.36 gpu=active
+14:37:15 turbo cpu=41C fan1=%25 fan2=%25 yük=0.33 gpu=suspended
+14:37:21 turbo cpu=43C fan1=%25 fan2=%25 yük=1.10 gpu=active
+14:37:27 turbo cpu=44C fan1=%25 fan2=%25 yük=1.01 gpu=active
+14:37:33 turbo cpu=44C fan1=%25 fan2=%25 yük=0.93 gpu=active
+14:37:39 turbo cpu=42C fan1=%25 fan2=%25 yük=0.85 gpu=suspended
+14:37:46 turbo cpu=45C fan1=%25 fan2=%25 yük=0.72 gpu=suspended
+14:37:52 turbo cpu=44C fan1=%25 fan2=%25 yük=0.75 gpu=suspended
+14:37:58 turbo cpu=45C fan1=%27 fan2=%27 yük=0.93 gpu=suspended
+14:38:04 turbo cpu=50C fan1=%28 fan2=%28 yük=1.25 gpu=active
+14:38:10 turbo cpu=67C fan1=%25 fan2=%25 yük=1.31 gpu=active
+14:38:16 turbo cpu=51C fan1=%25 fan2=%25 yük=1.41 gpu=active
+14:38:22 turbo cpu=47C fan1=%25 fan2=%25 yük=1.30 gpu=suspended
+14:38:29 turbo cpu=46C fan1=%25 fan2=%25 yük=1.19 gpu=suspended
+14:38:35 turbo cpu=46C fan1=%25 fan2=%25 yük=1.10 gpu=suspended
+14:38:41 turbo cpu=46C fan1=%25 fan2=%25 yük=0.93 gpu=suspended
+14:38:47 turbo cpu=49C fan1=%25 fan2=%25 yük=0.93 gpu=suspended
+14:38:53 turbo cpu=46C fan1=%25 fan2=%25 yük=0.86 gpu=suspended
+14:38:59 turbo cpu=46C fan1=%25 fan2=%25 yük=0.87 gpu=suspended
+14:39:06 turbo cpu=45C fan1=%25 fan2=%25 yük=0.74 gpu=suspended
+14:39:12 turbo cpu=45C fan1=%25 fan2=%25 yük=0.68 gpu=suspended
+14:39:18 turbo cpu=45C fan1=%25 fan2=%25 yük=0.70 gpu=suspended
+14:39:24 turbo cpu=45C fan1=%25 fan2=%25 yük=0.65 gpu=suspended
+14:39:30 turbo cpu=47C fan1=%25 fan2=%25 yük=0.59 gpu=suspended
+14:39:36 turbo cpu=59C fan1=%25 fan2=%25 yük=0.58 gpu=suspended
+geri dönüldü: turbo / performance

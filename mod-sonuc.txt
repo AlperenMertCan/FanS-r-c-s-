@@ -1,0 +1,45 @@
+profil=performance
+yüklendi: tuxedo_compatibility_check
+yüklendi: tuxedo_keyboard
+yüklendi: uniwill_wmi
+yüklendi: tuxedo_io
+crw------- 1 root root 506, 0 Ara 25 14:19 /dev/tuxedo_io
+ilk_mod=0x00
+14:19:52 [ilk] mod=0x00 TCC=5 cpu=49C fan1=%25 fan2=%25
+14:19:54 [ilk] mod=0x00 TCC=5 cpu=73C fan1=%25 fan2=%25
+14:19:57 [ilk] mod=0x00 TCC=5 cpu=70C fan1=%25 fan2=%25
+14:19:59 [ilk] mod=0x00 TCC=5 cpu=74C fan1=%25 fan2=%26
+14:20:01 [ilk] mod=0x00 TCC=5 cpu=73C fan1=%29 fan2=%29
+ADIM A
+  profil 1: beklenen=0xa0 okunan=0xa0 TUTTU
+14:20:03 [A] mod=0xa0 TCC=5 cpu=75C fan1=%33 fan2=%33
+14:20:06 [A] mod=0xa0 TCC=10 cpu=73C fan1=%36 fan2=%37
+14:20:08 [A] mod=0xa0 TCC=10 cpu=85C fan1=%40 fan2=%40
+14:20:10 [A] mod=0xa0 TCC=10 cpu=86C fan1=%44 fan2=%44
+14:20:12 [A] mod=0xa0 TCC=10 cpu=74C fan1=%48 fan2=%48
+14:20:14 [A] mod=0xa0 TCC=10 cpu=75C fan1=%50 fan2=%50
+14:20:16 [A] mod=0xa0 TCC=10 cpu=74C fan1=%48 fan2=%48
+ADIM B
+  profil 3: beklenen=0x10 okunan=0x10 TUTTU
+14:20:19 [B] mod=0x10 TCC=5 cpu=83C fan1=%48 fan2=%48
+14:20:21 [B] mod=0x10 TCC=5 cpu=84C fan1=%52 fan2=%52
+14:20:23 [B] mod=0x10 TCC=5 cpu=84C fan1=%56 fan2=%56
+14:20:25 [B] mod=0x10 TCC=5 cpu=84C fan1=%60 fan2=%60
+14:20:28 [B] mod=0x10 TCC=5 cpu=84C fan1=%63 fan2=%63
+14:20:30 [B] mod=0x10 TCC=5 cpu=84C fan1=%66 fan2=%66
+14:20:32 [B] mod=0x10 TCC=5 cpu=85C fan1=%70 fan2=%70
+ADIM C
+  profil 2: beklenen=0x00 okunan=0x00 TUTTU
+14:20:35 [C] mod=0x00 TCC=5 cpu=74C fan1=%74 fan2=%74
+14:20:37 [C] mod=0x00 TCC=5 cpu=74C fan1=%70 fan2=%70
+14:20:39 [C] mod=0x00 TCC=5 cpu=75C fan1=%66 fan2=%66
+14:20:41 [C] mod=0x00 TCC=5 cpu=74C fan1=%65 fan2=%65
+14:20:43 [C] mod=0x00 TCC=5 cpu=74C fan1=%65 fan2=%65
+14:20:45 [C] mod=0x00 TCC=5 cpu=74C fan1=%65 fan2=%65
+14:20:47 [C] mod=0x00 TCC=5 cpu=74C fan1=%65 fan2=%65
+GERI_DONUS mod=0x00 (ilk 0x00) TAMAM
+kaldırıldı: tuxedo_io
+kaldırıldı: uniwill_wmi
+kaldırıldı: tuxedo_keyboard
+kaldırıldı: tuxedo_compatibility_check
+BITTI cikis=0

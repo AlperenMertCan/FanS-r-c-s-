@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>Fan Modu</vendor>
+  <action id="org.fanmodu.set-mode">
+    <description>Change the laptop fan mode</description>
+    <description xml:lang="tr">Laptop fan modunu değiştir</description>
+    <message>Authentication is required to change the fan mode</message>
+    <message xml:lang="tr">Fan modunu değiştirmek için kimlik doğrulama gerekiyor</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>yes</allow_active>
+    </defaults>
+  </action>
+</policyconfig>

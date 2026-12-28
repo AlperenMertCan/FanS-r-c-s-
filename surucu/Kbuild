@@ -1,0 +1,5 @@
+# fanModu: tuxedo-drivers 4.25.0'dan yalnızca Uniwill mod kontrolü için gereken 4 modül
+obj-m += tuxedo_keyboard.o
+obj-m += uniwill_wmi.o
+obj-y += tuxedo_compatibility_check/
+obj-y += tuxedo_io/

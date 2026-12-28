@@ -1,0 +1,8 @@
+{
+  "uuid": "fan-modu@local",
+  "name": "Fan Modu",
+  "description": "Hızlı Ayarlar'dan laptop firmware modunu seçer: Ofis, Oyun, Turbo, Maks Fan.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.fan-modu",
+  "version-name": "1.0"
+}

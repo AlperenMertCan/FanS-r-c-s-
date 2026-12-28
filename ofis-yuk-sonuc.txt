@@ -1,0 +1,16 @@
+oyun -> oyun cpu=53C fan=%0 fan2=%0 sinir=%100 guc=performance
+turbo -> turbo cpu=62C fan=%0 fan2=%0 sinir=%100 guc=performance
+ofis -> ofis cpu=45C fan=%0 fan2=%0 sinir=%50 guc=power-saver
+== Ofis, 4 is parcacigi
+ofis cpu=47C fan=%0 fan2=%0 MHz(en hizli 4)=2300
+ofis cpu=49C fan=%0 fan2=%0 MHz(en hizli 4)=2299
+ofis cpu=49C fan=%0 fan2=%0 MHz(en hizli 4)=2299
+ofis cpu=49C fan=%0 fan2=%0 MHz(en hizli 4)=2299
+ofis cpu=49C fan=%0 fan2=%0 MHz(en hizli 4)=2300
+== Ofis, 20 is parcacigi
+ofis cpu=54C fan=%0 fan2=%0 MHz(en hizli 4)=2300
+ofis cpu=55C fan=%0 fan2=%0 MHz(en hizli 4)=2300
+ofis cpu=55C fan=%0 fan2=%0 MHz(en hizli 4)=2300
+ofis cpu=57C fan=%0 fan2=%0 MHz(en hizli 4)=2300
+ofis cpu=56C fan=%25 fan2=%25 MHz(en hizli 4)=2300
+son: ofis cpu=49C fan=%25 fan2=%25 sinir=%50

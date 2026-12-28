@@ -1,0 +1,20 @@
+=== 2026-12-25 13:46:15 çekirdek=7.4.0-3-cachyos güç=power-saver priz=1
+[1] renk=mavi
+    boşta: sıcaklık=46C limitler(MSR/MMIO)=200W 200W 200W 200W TCC=5
+    yükte: MHz=4560 4453 4532 4593 4491 4552 tepe=75C limitler=200W 200W 200W 200W TCC=5 sıcaklıktan_kesildi=hayır
+    fan_sesi=2
+[2] renk=mor
+    boşta: sıcaklık=46C limitler(MSR/MMIO)=200W 200W 200W 200W TCC=5
+    yükte: MHz=4501 4400 4515 4541 4498 4537 tepe=74C limitler=200W 200W 200W 200W TCC=5 sıcaklıktan_kesildi=hayır
+    fan_sesi=0
+[3] renk=yeşil
+    boşta: sıcaklık=46C limitler(MSR/MMIO)=200W 200W 200W 200W TCC=10
+    yükte: MHz=4527 4539 4470 4445 4451 4400 tepe=76C limitler=200W 200W 200W 200W TCC=10 sıcaklıktan_kesildi=hayır
+    fan_sesi=0
+[4] renk=mavi
+    boşta: sıcaklık=47C limitler(MSR/MMIO)=200W 200W 200W 200W TCC=5
+=== 2026-12-25 13:49:27 çekirdek=7.4.0-3-cachyos güç=power-saver priz=1
+[1] renk=mavi (Oyun)
+    boşta: sıcaklık=46C limitler(MSR/MMIO)=200W 200W 200W 200W TCC=5
+    yükte: MHz=4609 4586 4441 4509 4535 4480 tepe=80C limitler=200W 200W 200W 200W TCC=5 sıcaklıktan_kesildi=hayır
+    fan_sesi=?

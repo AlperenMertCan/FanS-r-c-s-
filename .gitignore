@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# Derlenmiş geçici modüller
+gecici-moduller/
+*.ko
+gschemas.compiled

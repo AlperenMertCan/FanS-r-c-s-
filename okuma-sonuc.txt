@@ -1,0 +1,35 @@
+yüklendi: tuxedo_compatibility_check
+yüklendi: tuxedo_keyboard
+yüklendi: uniwill_wmi
+yüklendi: tuxedo_io
+crw------- 1 root root 506, 0 Ara 25 14:17 /dev/tuxedo_io
+model=0x1a profil_sayısı=0 elle_kontrol=0x81
+14:17:18 mod(0x0751)=0x00 TCC=5 EC_cpu=54C coretemp=55C EC_2=32C fan1=0/200 (%0) fan2=0/200 (%0)
+14:17:20 mod(0x0751)=0x00 TCC=5 EC_cpu=54C coretemp=54C EC_2=32C fan1=0/200 (%0) fan2=0/200 (%0)
+14:17:22 mod(0x0751)=0x00 TCC=5 EC_cpu=54C coretemp=57C EC_2=32C fan1=0/200 (%0) fan2=0/200 (%0)
+14:17:25 mod(0x0751)=0x00 TCC=5 EC_cpu=57C coretemp=54C EC_2=32C fan1=0/200 (%0) fan2=0/200 (%0)
+14:17:27 mod(0x0751)=0x00 TCC=5 EC_cpu=56C coretemp=54C EC_2=32C fan1=0/200 (%0) fan2=0/200 (%0)
+14:17:28 >>> BILDIRIM 1: tusa bas
+14:17:29 mod(0x0751)=0x00 TCC=5 EC_cpu=56C coretemp=54C EC_2=32C fan1=0/200 (%0) fan2=0/200 (%0)
+14:17:31 mod(0x0751)=0x00 TCC=5 EC_cpu=55C coretemp=55C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:17:34 mod(0x0751)=0x00 TCC=5 EC_cpu=55C coretemp=53C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:17:36 mod(0x0751)=0x00 TCC=5 EC_cpu=54C coretemp=55C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:17:38 >>> BILDIRIM 2: tusa bas
+14:17:38 mod(0x0751)=0x00 TCC=5 EC_cpu=54C coretemp=56C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:17:41 mod(0x0751)=0x00 TCC=5 EC_cpu=54C coretemp=54C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:17:43 mod(0x0751)=0x00 TCC=5 EC_cpu=54C coretemp=53C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:17:45 mod(0x0751)=0x00 TCC=5 EC_cpu=54C coretemp=53C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:17:47 mod(0x0751)=0x00 TCC=5 EC_cpu=54C coretemp=53C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:17:48 >>> BILDIRIM 3: tusa bas
+14:17:50 mod(0x0751)=0x00 TCC=5 EC_cpu=55C coretemp=53C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:17:52 mod(0x0751)=0x00 TCC=5 EC_cpu=54C coretemp=52C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:17:54 mod(0x0751)=0x00 TCC=5 EC_cpu=53C coretemp=52C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:17:56 mod(0x0751)=0x00 TCC=5 EC_cpu=53C coretemp=52C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:17:59 mod(0x0751)=0x00 TCC=5 EC_cpu=53C coretemp=52C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:18:01 mod(0x0751)=0x00 TCC=5 EC_cpu=53C coretemp=52C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+14:18:03 mod(0x0751)=0x00 TCC=5 EC_cpu=52C coretemp=52C EC_2=32C fan1=50/200 (%25) fan2=50/200 (%25)
+kaldırıldı: tuxedo_io
+kaldırıldı: uniwill_wmi
+kaldırıldı: tuxedo_keyboard
+kaldırıldı: tuxedo_compatibility_check
+BITTI cikis=0
